@@ -14,9 +14,9 @@
 </head>
 <body>
   <h1>Reverse Vaccinology Against E. coli</h1>
-  <p>Your name | Your college</p>
+  <p>Alfred Jose | SIMATS Engineering</p>
   <h2>Abstract</h2>
-  <p>Write 4 to 5 lines about your project.</p>
+  <p>Test sample text.</p>
   <h2>Pipeline</h2>
   <img src="flowchart.png" alt="Pipeline flowchart">
 </body>
